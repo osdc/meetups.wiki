@@ -24,3 +24,7 @@ https://missing.csail.mit.edu/
 ### Free self-taught education :
 
 https://github.com/ossu/computer-science
+
+### For EVERYTHING:
+
+Google (or DuckDuckGo :P) : Google is your friend
