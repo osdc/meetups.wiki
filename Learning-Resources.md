@@ -27,4 +27,8 @@ https://github.com/ossu/computer-science
 
 ### For EVERYTHING:
 
-Google (or DuckDuckGo :P) : Google is your friend
+- Google (or DuckDuckGo :P)
+You'll find a lot of problems in your "programming journey". So Google anything and everything your terminal throws at you. 
+Sometimes asking questions on the communication channels  might seem easier than Googling but that is not advisable as:
+  1. You get an immediate response from Google so you don't have to wait around for anyone else to see your question and then answer it.
+  2. You might stop receiving answers for those questions after a while.
