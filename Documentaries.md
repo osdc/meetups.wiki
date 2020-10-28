@@ -1,3 +1,5 @@
+Documentaries serve as powerful tools that bring important topics to the table in a captivating way that also sparks conversation, and sometimes even social movements. Below are some documentaries about free and open source software and movements and some super amazing hackers who revolutionized the internet in general. They are quite motivating and inspiring so do give em a watch when you get some time :)
+
 - [Project Code Rush - The Beginnings of Netscape / Mozilla Documentary](https://www.youtube.com/watch?v=4Q7FTjhvZ7Y)
 
     Code Rush is a 2000 documentary following the lives of a group of Netscape engineers in Silicon Valley. It covers Netscape's last year as an independent company, from their announcement of the Mozilla open source project until their acquisition by AOL.
