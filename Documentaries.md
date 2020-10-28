@@ -1,5 +1,6 @@
-- [Project Code Rush - The Beginnings of Netscape / Mozilla Documentary](https://www.youtube.com/watch?v=4Q7FTjhvZ7Y&feature=youtu.be)
+- [Project Code Rush - The Beginnings of Netscape / Mozilla Documentary](https://www.youtube.com/watch?v=4Q7FTjhvZ7Y)
 - [The Code](https://www.youtube.com/watch?v=zPt_e9Cdk08)
 - [Revolution OS](https://www.youtube.com/watch?v=jw8K460vx1c)
-- [The Internet's Own Boy: The Story of Aaron Swartz](https://www.youtube.com/watch?v=3Q6Fzbgs_Lg&feature=youtu.be)
+- [The Internet's Own Boy: The Story of Aaron Swartz](https://www.youtube.com/watch?v=3Q6Fzbgs_Lg)
 - [CitizenFour](https://www.youtube.com/watch?v=EDhB-A23IUk)
+- [Default to Open](https://youtu.be/vhYMRtqvMg8)
