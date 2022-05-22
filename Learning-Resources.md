@@ -15,7 +15,7 @@ http://jlord.us/git-it/
 
 ### For starting out with programming: 
 
-https://cs50.harvard.edu/x/2020
+https://cs50.harvard.edu/x/2022
 
 ### The Missing Semester of Your CS Education : 
 
